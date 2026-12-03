@@ -1,0 +1,45 @@
+# LuckyNumber (UE5 Prototype)
+
+## Overview
+LuckyNumber is a solo card-based puzzle game where players aim to maximize their score by creating combo chains through strategic card selection and pattern recognition.
+
+---
+
+## How to Play
+
+### Setup
+- Draw 10 cards from a shuffled deck
+- Choose a “Lucky Number” (1–9)
+
+### Gameplay Loop
+- Cards matching the Lucky Number trigger additional draws
+- Special cards also trigger additional draws
+- Players build combo chains through rule-based interactions
+
+### Win Condition
+- Score is based on the total number of cards moved to the waste pile
+
+---
+
+## Core Mechanics
+
+- Rule-based combo system (sequence + matching groups)
+- Recursive resolution system for chain reactions
+- Draw system influenced by Lucky Number selection
+- Randomized deck for replayability
+
+---
+
+## Current Progress
+
+The following core systems have been implemented in Unreal Engine 5 Blueprints:
+
+- Card data structure system for defining card properties and types
+- Deck Manager Blueprint responsible for initializing the deck and handling card drawing logic
+- Game Manager Blueprint handling overall game flow and UI state transitions (main menu, start game, and lucky number selection)
+- Basic UI integration between gameplay systems and menus
+
+### In Progress
+- Combo detection system (rule-based resolution logic)
+- Waste pile management and scoring system
+- Card resolution and chain reaction behavior
