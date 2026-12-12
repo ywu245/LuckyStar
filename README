@@ -1,45 +1,24 @@
-# LuckyNumber (UE5 Prototype)
 
-## Overview
-LuckyNumber is a solo card-based puzzle game where players aim to maximize their score by creating combo chains through strategic card selection and pattern recognition.
+# Lucky Star
 
----
+Lucky Star is strategic card game where players combine cards and make decisions to maximize their score.
 
-## How to Play
+**Engine:** Unreal Engine 5  
+**Language:** Blueprints  
+**Status:** Playable Prototype – Final Polish
 
-### Setup
-- Draw 10 cards from a shuffled deck
-- Choose a “Lucky Number” (1–9)
+## Features
 
-### Gameplay Loop
-- Cards matching the Lucky Number trigger additional draws
-- Special cards also trigger additional draws
-- Players build combo chains through rule-based interactions
+- Designed card combinations and scoring systems.
+- Multiple submission types with different rewards.
+- Strategic hand and deck management.
+- Deck renewal system that allows players to continue playing at a cost.
+- Dynamic card hand management and UI interactions.
 
-### Win Condition
-- Score is based on the total number of cards moved to the waste pile
+## Development
 
----
+The game is fully playable, with core gameplay systems and mechanics implemented. I am currently refining the player experience through visual design, card artwork, sound effects, and gameplay feedback before the first release.
 
-## Core Mechanics
+## Game Design Document
 
-- Rule-based combo system (sequence + matching groups)
-- Recursive resolution system for chain reactions
-- Draw system influenced by Lucky Number selection
-- Randomized deck for replayability
-
----
-
-## Current Progress
-
-The following core systems have been implemented in Unreal Engine 5 Blueprints:
-
-- Card data structure system for defining card properties and types
-- Deck Manager Blueprint responsible for initializing the deck and handling card drawing logic
-- Game Manager Blueprint handling overall game flow and UI state transitions (main menu, start game, and lucky number selection)
-- Basic UI integration between gameplay systems and menus
-
-### In Progress
-- Combo detection system (rule-based resolution logic)
-- Waste pile management and scoring system
-- Card resolution and chain reaction behavior
+[View the Game Design Document](https://docs.google.com/document/d/1Iwtbb8828Hcud6TTK2jxOn-yhG7hea7YYS4EIX75cpI/edit?usp=sharing)
